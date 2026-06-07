@@ -1,0 +1,1 @@
+package com.aadhi.collab.repository; import com.aadhi.collab.model.Task; import org.springframework.data.jpa.repository.JpaRepository; public interface TaskRepository extends JpaRepository<Task,Long>{}

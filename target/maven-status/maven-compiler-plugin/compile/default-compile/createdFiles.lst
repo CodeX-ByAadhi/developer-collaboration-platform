@@ -1,0 +1,8 @@
+com\aadhi\collab\model\Task.class
+com\aadhi\collab\repository\ProjectRepository.class
+com\aadhi\collab\repository\TeamMemberRepository.class
+com\aadhi\collab\model\Project.class
+com\aadhi\collab\controller\AppController.class
+com\aadhi\collab\repository\TaskRepository.class
+com\aadhi\collab\model\TeamMember.class
+com\aadhi\collab\DeveloperCollaborationApplication.class
